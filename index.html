@@ -1,136 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Zirwa Khalid — Mechatronics Engineering Student interested in robotics, embedded systems, electronics and IoT.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Zirwa Khalid | Mechatronics Engineering Student</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zirwa Khalid — Mechatronics Engineering student portfolio.">
+<meta name="theme-color" content="#091321">
+<title>Zirwa Khalid | Engineering Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#091321;--panel:#111f31;--panel2:#162940;--ink:#eef6ff;--muted:#a5b5c9;--cyan:#70e5f2;--line:#ffffff20;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#17405a66,transparent 34%),var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#091321df;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:800;font-size:1.2rem;letter-spacing:-.06em}.logo span{color:var(--cyan)}nav{display:flex;gap:25px;color:var(--muted);font-size:.85rem}nav a:hover{color:var(--cyan)}.menu{display:none;background:transparent;border:1px solid var(--line);color:var(--ink);padding:8px 12px;border-radius:9px}
+.hero{padding:100px 0 85px;display:grid;grid-template-columns:1.3fr .7fr;gap:55px;align-items:center}.eyebrow,.mono{font: .72rem 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan)}h1{font-size:clamp(3.2rem,7vw,5.8rem);line-height:1.02;letter-spacing:-.075em;margin:18px 0}.hero h1 span{color:var(--cyan)}.lead{font-size:1.08rem;color:#bdcada;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 18px;border:1px solid var(--line);border-radius:10px;font-weight:700;font-size:.88rem}.btn.primary{background:var(--cyan);color:#07131e;border-color:var(--cyan)}.btn:hover{transform:translateY(-2px)}
+.profile{padding:27px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#19344d,#101b2b);text-align:center;box-shadow:0 25px 70px #0003}.monogram{width:145px;height:145px;margin:5px auto 22px;border-radius:38px;display:grid;place-items:center;background:linear-gradient(145deg,#1b4b62,#102235);border:1px solid #70e5f255;color:var(--cyan);font-size:3.6rem;font-weight:800;letter-spacing:-.1em;transform:rotate(-5deg)}.profile h3{margin:0}.profile p{margin:4px 0 20px;color:var(--muted);font-size:.85rem}.stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;text-align:left}.stat{padding:12px;border:1px solid var(--line);border-radius:11px;background:#ffffff08}.stat b{display:block;font-size:.83rem}.stat small{color:var(--muted);font-size:.7rem}
+section{padding:75px 0;border-top:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}.head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.06em;margin:7px 0 0}.head p{max-width:430px;color:var(--muted);font-size:.9rem;margin:0}.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.panel{background:linear-gradient(145deg,var(--panel),#0e1928);border:1px solid var(--line);border-radius:17px;padding:26px}.panel p{color:#bac9da}.facts{display:grid;grid-template-columns:1fr 1fr;gap:11px}.fact{padding:16px;border:1px solid var(--line);border-radius:12px;background:#ffffff06}.fact small{display:block;color:var(--muted)}.fact b{font-size:.88rem}
+.project{padding:0;overflow:hidden;display:grid;grid-template-columns:.8fr 1.2fr}.art{min-height:315px;display:grid;place-items:center;background:radial-gradient(circle,#28617a,#132b43 58%,#0d1928)}.bot{width:175px;height:175px;border-radius:42px;background:linear-gradient(145deg,#f3fbff,#a9cbd5);display:grid;place-items:center;box-shadow:0 25px 50px #0008;transform:rotate(-5deg)}.screen{width:130px;height:102px;border-radius:30px;background:#081522;border:5px solid #d7e9ee;display:flex;justify-content:center;align-items:center;gap:18px}.eye{height:32px;width:24px;border-radius:50%;background:var(--cyan);box-shadow:0 0 16px #70e5f288}.project-copy{padding:30px}.tag{display:inline-block;color:var(--cyan);border:1px solid #70e5f244;border-radius:30px;padding:5px 10px;font: .68rem 'DM Mono',monospace;text-transform:uppercase}.project h3{font-size:1.8rem;letter-spacing:-.05em;margin:14px 0 7px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.chip{font-size:.72rem;padding:6px 9px;background:#ffffff0a;border:1px solid var(--line);border-radius:7px}.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stage{padding:12px;border:1px solid var(--line);border-radius:10px;background:#ffffff06}.stage b{display:block;font-size:.78rem}.stage small{font-size:.7rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}.card{padding:22px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}.symbol{font-size:1.35rem;color:var(--cyan);margin-bottom:12px}.card h3{margin:0 0 6px;font-size:1rem}.card p{margin:0;color:var(--muted);font-size:.83rem}
+.timeline{border-left:1px solid #70e5f277;margin-left:8px;padding-left:24px}.event{position:relative;margin:13px 0 20px}.event:before{content:'';position:absolute;left:-30px;top:7px;width:10px;height:10px;background:var(--cyan);border-radius:50%;box-shadow:0 0 0 5px #70e5f21c}.event b{display:block}.event small{color:var(--muted)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.person{padding:20px;border:1px solid var(--line);border-radius:14px;background:#ffffff06}.avatar{width:40px;height:40px;border-radius:12px;background:#70e5f21a;color:var(--cyan);display:grid;place-items:center;font-weight:800;margin-bottom:12px}.person h3{font-size:.95rem;margin:0}.person p{font-size:.77rem;color:var(--muted);margin:3px 0 10px}.person a{font: .68rem 'DM Mono',monospace;color:var(--cyan)}
+.contact{padding:32px;border:1px solid #70e5f244;border-radius:18px;background:linear-gradient(110deg,#123149,#111f31);display:flex;align-items:center;justify-content:space-between;gap:20px}.contact h2{margin:6px 0;font-size:2rem;letter-spacing:-.05em}.contact p{margin:0;color:var(--muted)}footer{padding:26px 0;color:var(--muted);font-size:.78rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:70px 0}.profile{max-width:430px}.grid2,.project{grid-template-columns:1fr}.art{min-height:250px}.head{display:block}.head p{margin-top:10px}.cards{grid-template-columns:1fr 1fr}.team{grid-template-columns:1fr}}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}nav{display:none;position:absolute;top:72px;left:0;right:0;padding:20px;background:#0b1726;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.cards{grid-template-columns:1fr}.stages{grid-template-columns:1fr}.contact{display:block}.contact .btn{margin-top:18px}}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Zirwa Khalid home">ZK<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#reading">Reading</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a class="nav-contact" href="#contact">Contact <span>↗</span></a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> MECHATRONICS ENGINEERING STUDENT</p>
-        <h1>Hi, I'm <span>Zirwa Khalid.</span><br>Curious about how things work.</h1>
-        <p class="hero-intro">I’m an engineering student exploring the intersection of mechanics, electronics and intelligent technology. I enjoy learning by building, experimenting and solving practical problems.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#projects">Explore my work <span>↘</span></a>
-          <a class="text-link" href="https://github.com/ZirwaKhalid" target="_blank" rel="noopener noreferrer">Visit GitHub <span>↗</span></a>
-        </div>
-        <div class="hero-meta">
-          <span><i></i> Robotics & embedded systems</span>
-          <span><i></i> Learning through projects</span>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="Abstract engineering-inspired illustration">
-        <div class="art-grid"></div>
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="core"><span>ZK</span></div>
-        <div class="orbit-dot dot-one"></div>
-        <div class="orbit-dot dot-two"></div>
-        <div class="art-label label-top">DESIGN <b>×</b> BUILD</div>
-        <div class="art-label label-bottom">IDEAS INTO SYSTEMS</div>
-      </div>
-    </section>
-
-    <section class="section section-soft" id="about">
-      <div class="container two-column">
-        <div>
-          <p class="section-kicker">01 / A LITTLE ABOUT ME</p>
-          <h2>Engineering is where <span>curiosity becomes creation.</span></h2>
-        </div>
-        <div class="section-body">
-          <p>I’m Zirwa Khalid, a Mechatronics Engineering student interested in creating and understanding systems that bring hardware and software together.</p>
-          <p>My interests include robotics, microcontrollers, connected devices and electronics. I’m building my knowledge one concept and one project at a time, and I’m always keen to explore new tools and ideas.</p>
-          <a class="inline-link" href="https://github.com/ZirwaKhalid" target="_blank" rel="noopener noreferrer">Find me on GitHub <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="research">
-      <div class="section-heading">
-        <div><p class="section-kicker">02 / WHAT I'M EXPLORING</p><h2>Research interests</h2></div>
-        <p class="heading-note">Areas I’m interested in learning more about and exploring through practical work.</p>
-      </div>
-      <div class="interest-grid">
-        <article class="interest-card"><span class="card-number">01</span><div class="interest-icon">⌁</div><h3>Robotics & automation</h3><p>How sensors, actuators and control systems help machines interact with the world.</p></article>
-        <article class="interest-card"><span class="card-number">02</span><div class="interest-icon">⌘</div><h3>Embedded systems</h3><p>Microcontrollers and the combination of hardware and software in real applications.</p></article>
-        <article class="interest-card"><span class="card-number">03</span><div class="interest-icon">⌁</div><h3>Internet of Things</h3><p>Connected devices, data exchange and useful applications of smart systems.</p></article>
-        <article class="interest-card"><span class="card-number">04</span><div class="interest-icon">ϟ</div><h3>Electronics</h3><p>Electronic circuits, components and the foundations behind intelligent devices.</p></article>
-      </div>
-    </section>
-
-    <section class="section section-soft" id="reading">
-      <div class="container reading-layout">
-        <div><p class="section-kicker">03 / KEEPING CURIOUS</p><h2>Reading &<br><span>learning notes.</span></h2><p class="reading-intro">A small space for resources, books and ideas that shape what I’m learning.</p></div>
-        <div class="reading-panel">
-          <div class="reading-row"><span class="reading-type">CURRENTLY LEARNING</span><div><h3>Microcontrollers & embedded systems</h3><p>Exploring how microcontrollers connect code with physical devices.</p></div><span class="arrow">↗</span></div>
-          <div class="reading-row"><span class="reading-type">TOPIC TO EXPLORE</span><div><h3>Control systems and robotics</h3><p>Building a stronger foundation in feedback, motion and automation.</p></div><span class="arrow">↗</span></div>
-          <div class="reading-row"><span class="reading-type">READING LIST</span><div><h3>My notes and useful resources</h3><p>This section can grow as you add books, articles and course notes.</p></div><span class="arrow">↗</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="projects">
-      <div class="section-heading">
-        <div><p class="section-kicker">04 / SELECTED WORK</p><h2>Projects & experiments</h2></div>
-        <p class="heading-note">A portfolio gets stronger as you document what you make. Replace these starter cards with your own completed work.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card"><div class="project-visual visual-blue"><span class="visual-symbol">⌘</span><span class="visual-caption">01 — EMBEDDED</span></div><div class="project-info"><div class="project-tags"><span>Arduino</span><span>Electronics</span></div><h3>Arduino-based project</h3><p>Add a short description of the problem, what you built and what you learned.</p><span class="project-status">ADD PROJECT DETAILS</span></div></article>
-        <article class="project-card"><div class="project-visual visual-lilac"><span class="visual-symbol">⌁</span><span class="visual-caption">02 — CONNECTED SYSTEMS</span></div><div class="project-info"><div class="project-tags"><span>ESP32</span><span>IoT</span></div><h3>ESP32 / IoT experiment</h3><p>Describe your device, sensors, connectivity and the result of your experiment.</p><span class="project-status">ADD PROJECT DETAILS</span></div></article>
-        <article class="project-card"><div class="project-visual visual-sand"><span class="visual-symbol">ϟ</span><span class="visual-caption">03 — ROBOTICS</span></div><div class="project-info"><div class="project-tags"><span>Robotics</span><span>Prototyping</span></div><h3>Robotics project</h3><p>Showcase a robot or mechanism, including its purpose and your contribution.</p><span class="project-status">ADD PROJECT DETAILS</span></div></article>
-      </div>
-    </section>
-
-    <section class="section section-soft" id="skills">
-      <div class="container skills-layout">
-        <div><p class="section-kicker">05 / MY TOOLKIT</p><h2>Skills &<br><span>technologies.</span></h2><p class="skills-intro">Tools and topics I’m developing through coursework, practice and projects.</p></div>
-        <div class="skills-content">
-          <div class="skill-group"><h3>Core interests</h3><div class="skill-list"><span>Robotics</span><span>Electronics</span><span>Internet of Things</span></div></div>
-          <div class="skill-group"><h3>Platforms & hardware</h3><div class="skill-list"><span>Arduino</span><span>ESP32</span><span>Microcontrollers</span></div></div>
-          <div class="skill-group"><h3>Currently developing</h3><div class="skill-list"><span>Embedded systems</span><span>Prototyping</span><span>Problem solving</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="container contact-inner">
-        <p class="section-kicker">06 / LET'S CONNECT</p>
-        <h2>Have an idea or want<br>to <span>talk engineering?</span></h2>
-        <p>I’d be happy to connect, exchange ideas and learn about interesting projects.</p>
-        <div class="contact-actions"><a class="button button-dark" href="https://github.com/ZirwaKhalid" target="_blank" rel="noopener noreferrer">GitHub profile <span>↗</span></a><a class="text-link" href="mailto:hello@example.com">Email me <span>↗</span></a></div>
-        <p class="email-note">Replace hello@example.com in index.html with your preferred email address.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner"><a class="brand" href="#home">ZK<span>.</span></a><p>Designed & built by Zirwa Khalid</p><p>© <span id="year"></span> Zirwa Khalid</p></div>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<header><div class="wrap nav"><a class="logo" href="#home">ZK<span>.</span></a><nav id="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Education</a><a href="#team">Team</a><a href="#contact">Contact</a></nav><button class="menu" id="toggle">Menu ☰</button></div></header>
+<main>
+<div class="wrap hero" id="home"><div><div class="eyebrow">Mechatronics Engineering · Student Portfolio</div><h1>Hi, I'm<br><span>Zirwa Khalid.</span></h1><p class="lead">An engineering student exploring the intersection of electronics, mechanics and intelligent technology. I enjoy turning ideas into practical projects, learning by building, and documenting every step along the way.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Get in touch</a></div></div><aside class="profile"><div class="monogram">ZK</div><h3>Curious mind. Builder's mindset.</h3><p>Learning · Designing · Creating</p><div class="stats"><div class="stat"><b>Mechatronics</b><small>Field of study</small></div><div class="stat"><b>Air University</b><small>Islamabad</small></div><div class="stat"><b>Hands-on</b><small>Project learning</small></div><div class="stat"><b>2026</b><small>Academic journey</small></div></div></aside></div>
+<section id="about"><div class="wrap"><div class="head"><div><div class="eyebrow">01 / About me</div><h2>A little about my journey.</h2></div><p>Building a foundation in engineering through coursework, experimentation and collaborative projects.</p></div><div class="grid2"><div class="panel"><div class="mono">Who I am</div><p>I'm Zirwa Khalid, a Mechatronics Engineering student at Air University, Islamabad. My degree brings together the areas that interest me most: mechanical systems, electronics, programming and automation.</p><p>I'm at the beginning of my engineering journey, so this portfolio is a growing record of what I learn, design and build. I value practical experience, teamwork and understanding how things work—not just how they look.</p></div><div class="facts"><div class="fact"><small>Degree</small><b>BE Mechatronics Engineering</b></div><div class="fact"><small>University</small><b>Air University</b></div><div class="fact"><small>Campus</small><b>Islamabad, Pakistan</b></div><div class="fact"><small>Current stage</small><b>Undergraduate student</b></div></div></div></div></section>
+<section id="projects"><div class="wrap"><div class="head"><div><div class="eyebrow">02 / Featured work</div><h2>Projects in progress.</h2></div><p>Ideas become engineering projects through prototyping, testing and iteration.</p></div><article class="panel project"><div class="art"><div class="bot"><div class="screen"><i class="eye"></i><i class="eye"></i></div></div></div><div class="project-copy"><span class="tag">ICT Theme Project · 2026</span><h3>Moodkey — The Interactive Robot</h3><p><b>Your Little Interactive Buddy.</b> Moodkey is a pocket-sized robotic keychain designed around an ESP32 microcontroller and a small OLED display. Its screen shows expressions that respond to user interaction, making it a playful introduction to electronics and coding.</p><div class="chips"><span class="chip">ESP32</span><span class="chip">OLED display</span><span class="chip">Embedded systems</span><span class="chip">Open-source concept</span></div><div class="stages"><div class="stage"><b>Stage 1 · Button</b><small>In progress — expression states controlled by a button.</small></div><div class="stage"><b>Stage 2 · Motion</b><small>Planned — motion-sensor interaction.</small></div><div class="stage"><b>Stage 3 · Sound</b><small>Planned — audio playback.</small></div></div><p class="mono" style="margin-top:17px">Team project · Mechatronics Engineering</p></div></article><div class="cards"><article class="card"><div class="symbol">⌁</div><h3>Rotating Stand</h3><p>A workshop design task combining wood, metal and electrical components, with a motor-driven rotating platform.</p></article><article class="card"><div class="symbol">ϟ</div><h3>Electronics & Circuits</h3><p>Coursework and practical exercises exploring circuit analysis, components and simulation.</p></article><article class="card"><div class="symbol">⌘</div><h3>CAD & Technical Design</h3><p>Developing technical drawing and CAD skills through engineering workshop tasks.</p></article></div></div></section>
+<section id="skills"><div class="wrap"><div class="head"><div><div class="eyebrow">03 / Technical interests</div><h2>Areas I'm exploring.</h2></div><p>A snapshot of my current learning areas. This list will grow with hands-on experience.</p></div><div class="cards"><div class="card"><div class="symbol">⚙</div><h3>Mechatronics</h3><p>Mechanical systems, electronics, sensors and hardware-software integration.</p></div><div class="card"><div class="symbol">▤</div><h3>Embedded Systems</h3><p>Beginning to work with ESP32, Arduino IDE, buttons and OLED displays.</p></div><div class="card"><div class="symbol">⌗</div><h3>Circuit Analysis</h3><p>Learning circuit fundamentals, practical measurements and simulation.</p></div><div class="card"><div class="symbol">◫</div><h3>CAD & Drafting</h3><p>Developing technical drawing and CAD modelling skills.</p></div><div class="card"><div class="symbol">⌘</div><h3>Digital Tools</h3><p>Documentation, presentations and online project collaboration.</p></div><div class="card"><div class="symbol">✳</div><h3>Teamwork</h3><p>Collaborating on university projects and presenting ideas clearly.</p></div></div></div></section>
+<section id="journey"><div class="wrap"><div class="head"><div><div class="eyebrow">04 / Education</div><h2>My learning journey.</h2></div><p>Focused on building strong fundamentals and gaining practical engineering experience.</p></div><div class="panel timeline"><div class="event"><b>BE Mechatronics Engineering</b><small>Air University · Islamabad · Currently pursuing</small></div><div class="event"><b>FSc Pre-Engineering</b><small>Completed in 2026</small></div></div></div></section>
+<section id="team"><div class="wrap"><div class="head"><div><div class="eyebrow">05 / Collaboration</div><h2>People I build with.</h2></div><p>Teamwork is a big part of engineering. Here's the team behind the Moodkey ICT project.</p></div><div class="team"><article class="person"><div class="avatar">AM</div><h3>Aoun Muhammad</h3><p>Group Leader · 2600780</p><a href="https://aoun-mectro.github.io/Aoun-Muhammad" target="_blank" rel="noopener">VIEW PORTFOLIO ↗</a></article><article class="person"><div class="avatar">MF</div><h3>Muhammad Faizan Abbas</h3><p>Team Member · 2600771</p><a href="https://aoun-mectro.github.io/M-Faizan" target="_blank" rel="noopener">VIEW PORTFOLIO ↗</a></article><article class="person"><div class="avatar">ZK</div><h3>Zirwa Khalid</h3><p>Team Member · 2600774</p><span class="mono">YOU ARE HERE</span></article></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">06 / Contact</div><h2>Let's connect.</h2><p>Have a project, collaboration idea or opportunity? I'd be happy to hear from you.</p><p style="margin-top:9px;font-size:.85rem">zirwa.mechtro@gmail.com</p></div><a class="btn primary" href="mailto:zirwa.mechtro@gmail.com?subject=Hello%20Zirwa">Email me ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Zirwa Khalid. Engineering portfolio.</span><a href="#home">Back to top ↑</a></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();const btn=document.getElementById('toggle'),links=document.getElementById('links');btn.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));</script>
+</body></html>
